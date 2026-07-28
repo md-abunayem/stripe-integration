@@ -4,8 +4,6 @@ node_modules/
 .pnp.js
 
 # Environment variables (CRITICAL FOR STRIPE KEYS)
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -27,7 +25,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # IDE / Editor folders
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -38,3 +35,4 @@ Thumbs.db
 
 # Testing / Coverage
 /coverage
+config.bat
